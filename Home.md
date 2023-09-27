@@ -5,8 +5,15 @@
 # Project name
 |SI.No.|Name|Address|Hobbies|Photo|
 |-------|------|------|-----|------|
-|1|Yallaling Obannagol|Mutaga|Playing outdoor games|![WhatsApp Image 2023-09-27 at 15 44 13](https://github.com/Obannagol/Introduction-of-team/assets/146080224/3184310c-8284-4435-acae-bbac620a30ff)|
-|2|Arya V Mane|
+|1|Yallaling Obannagol|Mutaga|Playing outdoor games|![Screenshot (62)](https://github.com/Obannagol/Introduction-of-team/assets/146080224/675feaf7-f540-4d54-9b01-55a1f22f614f)|
+|2|Arya V Mane|RC Nagar 2nd stage Belagavi|Reading|![Screenshot (60)](https://github.com/Obannagol/Introduction-of-team/assets/146080224/5ef4151b-0645-45a2-a76a-dc21c60d3d9d)
+
+
+
+
+
+
+
 
 
 
