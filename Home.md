@@ -5,7 +5,7 @@
 # Project name
 |SI.No.|Name|Address|Hobbies|Photo|
 |-------|------|------|-----|------|
-|1|Yallaling Obannagol| Nehru galli Mutaga,Belagavi|Playing outdoor games|![Screenshot (62)](https://github.com/Obannagol/Introduction-of-team/assets/146080224/675feaf7-f540-4d54-9b01-55a1f22f614f)|
+|1|Yallaling Obannagol| Nehru galli Mutaga,Belagavi.Contact no.7760374680 |Playing outdoor games|![Screenshot (62)](https://github.com/Obannagol/Introduction-of-team/assets/146080224/675feaf7-f540-4d54-9b01-55a1f22f614f)|
 |2|Arya V Mane| RC Nagar 2nd stage,Belagavi|Reading|![Screenshot (60)](https://github.com/Obannagol/Introduction-of-team/assets/146080224/5ef4151b-0645-45a2-a76a-dc21c60d3d9d)|
 |3|Shreya Tupale|
 
